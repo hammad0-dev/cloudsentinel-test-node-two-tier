@@ -1,0 +1,14 @@
+{
+  "name": "cloudsentinel-test-node-two-tier",
+  "version": "1.0.0",
+  "description": "Minimal two-tier demo (Express + PostgreSQL client) for CloudSentinel pipeline tests",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
